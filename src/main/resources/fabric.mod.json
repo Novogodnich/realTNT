@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "realtnt",
+	"version": "${version}",
+	"name": "realTNT",
+	"description": "Restores the actual force of the TNT explosion",
+	"authors": [
+		"Novogodnich"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "LGPL-3.0",
+	"icon": "assets/realtnt/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.example.realtnt.RealTNT"
+		]
+	},
+	"mixins": [
+		"realtnt.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.0",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
